@@ -1,13 +1,11 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Emerson Siqueira, Product Designer e UX/UI">
-</p>
-
-<p align="center">
   <a href="https://emesiqueira.github.io"><img src="https://img.shields.io/badge/Portfólio-141318?style=for-the-badge&logo=googlechrome&logoColor=7EE0A0" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/emesiqueira"><img src="https://img.shields.io/badge/LinkedIn-141318?style=for-the-badge&logo=linkedin&logoColor=B9A6E6" alt="LinkedIn"></a>
   <a href="https://www.behance.net/emesiqueira"><img src="https://img.shields.io/badge/Behance-141318?style=for-the-badge&logo=behance&logoColor=E8694A" alt="Behance"></a>
-  <a href="mailto:emersonsiqueira@live.com"><img src="https://img.shields.io/badge/E--mail-141318?style=for-the-badge&logo=maildotru&logoColor=F4D35E" alt="E-mail"></a>
+  <a href="https://emesiqueira.github.io/#contato"><img src="https://img.shields.io/badge/Contato-141318?style=for-the-badge&logo=maildotru&logoColor=F4D35E" alt="Contato"></a>
 </p>
+
+<p align="center"><sub>✉️ emersonsiqueira@live.com</sub></p>
 
 ## Oi, eu sou o Emerson
 
