@@ -18,7 +18,7 @@ Here on GitHub you'll find the code for my portfolio, which I designed and built
 <br>
 
 <p align="center">
-  <a name="tools"><img src="https://skillicons.dev/icons?i=figma,ps,notion,html,css,js,git,github,vscode&theme=dark" alt="Figma, Photoshop, Notion, HTML, CSS, JavaScript, Git, GitHub and VS Code"></a>
+  <a name="tools"><img src="https://skillicons.dev/icons?i=figma,ps,notion,html,css,js,git,github,vscode&theme=dark" width="340" alt="Figma, Photoshop, Notion, HTML, CSS, JavaScript, Git, GitHub and VS Code"></a>
 </p>
 
 <br>
@@ -33,10 +33,8 @@ Here on GitHub you'll find the code for my portfolio, which I designed and built
 │   | ' \/ -_) | / _ \ \ V  V / _ \ '_| / _` |   │
 │   |_||_\___|_|_\___/  \_/\_/\___/_| |_\__,_|   │
 │                                                │
-│   design · code · ux                           │
-│                                                │
 │   ┌──────────┐  ┌──────────┐  ┌──────────┐     │
-│   │ ░░░░░░░░ │  │ ░░░░░░░░ │  │ ░░░░░░░░ │     │
+│   │ research │  │  design  │  │   code   │     │
 │   └──────────┘  └──────────┘  └──────────┘     │
 │                                 [ say hi → ]   │
 └────────────────────────────────────────────────┘
