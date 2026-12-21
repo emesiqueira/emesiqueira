@@ -1,5 +1,5 @@
 <p align="center">
-  <a name="banner"><img src="assets/banner.svg" width="100%" alt="Emerson Siqueira, Product Designer and UX/UI"></a>
+  <a name="banner"><img src="assets/banner-2026.svg" width="100%" alt="Emerson Siqueira, Product Designer and UX/UI"></a>
 </p>
 
 <p align="center">
