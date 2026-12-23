@@ -34,21 +34,4 @@ Here on GitHub you'll find the code for my portfolio, which I designed and built
   <a name="tools"><img src="https://img.shields.io/badge/Lighthouse-141318?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0Y0NEIyMSIgZD0iTTEyIDBsNS41IDMuNXY1SDIwdjNoLTIuMjVsMiAxMi41SDQuMjVsMi0xMi41SDR2LTNoMi41VjMuNTN6bTIuOTQgMTMuMjVsLTYuMjIgMi4yNkw4IDIwLjA0bDcuNS0yLjc1ek0xMiAzLjU2TDkuNSA1LjE3VjguNWg1VjUuMTVaIi8+PC9zdmc+" alt="Lighthouse"></a>
 </p>
 
-<br>
 
-```text
-┌────────────────────────────────────────────────┐
-│ o o o                                          │
-├────────────────────────────────────────────────┤
-│                                                │
-│    _        _ _                      _    _    │
-│   | |_  ___| | |___  __ __ _____ _ _| |__| |   │
-│   | ' \/ -_) | / _ \ \ V  V / _ \ '_| / _` |   │
-│   |_||_\___|_|_\___/  \_/\_/\___/_| |_\__,_|   │
-│                                                │
-│   ┌──────────┐  ┌──────────┐  ┌──────────┐     │
-│   │ research │  │  design  │  │   code   │     │
-│   └──────────┘  └──────────┘  └──────────┘     │
-│                                 [ say hi → ]   │
-└────────────────────────────────────────────────┘
-```
